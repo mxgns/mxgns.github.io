@@ -15,9 +15,9 @@
 <p>Yellow leaves</p>
 <figure><img src="157-image-01-resized.jpg" alt="Image 1"></figure>
 
-<figure><img src="157-image-04-resized.jpg" alt="Image 4"></figure>
-
 <div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-02-resized.jpg" alt="Image 2"></figure><figure style="flex-grow:0.7500"><img src="157-image-03-resized.jpg" alt="Image 3"></figure></div>
+
+<figure><img src="157-image-04-resized.jpg" alt="Image 4"></figure>
 
 <p>d47</p>
 <div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-06-resized.jpg" alt="Image 6"></figure><figure style="flex-grow:0.6980"><img src="157-image-05-resized.jpg" alt="Image 5"></figure></div>
@@ -28,13 +28,13 @@
 <figure><img src="157-image-09-resized.jpg" alt="Image 9"></figure>
 
 <p>Kamakura</p>
-<figure><img src="157-image-10-resized.jpg" alt="Image 10"></figure>
+<div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-13-resized.jpg" alt="Image 13"></figure><figure style="flex-grow:0.7500"><img src="157-image-10-resized.jpg" alt="Image 10"></figure></div>
 
 <div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-20-resized.jpg" alt="Image 20"></figure><figure style="flex-grow:0.7500"><img src="157-image-11-resized.jpg" alt="Image 11"></figure></div>
 
 <figure><img src="157-image-12-resized.jpg" alt="Image 12"></figure>
 
-<div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-13-resized.jpg" alt="Image 13"></figure><figure style="flex-grow:0.7500"><img src="157-image-14-resized.jpg" alt="Image 14"></figure></div>
+<figure><img src="157-image-14-resized.jpg" alt="Image 14"></figure>
 
 <div class="image-row"><figure style="flex-grow:0.7500"><img src="157-image-15-resized.jpg" alt="Image 15"></figure><figure style="flex-grow:0.7500"><img src="157-image-16-resized.jpg" alt="Image 16"></figure></div>
 
