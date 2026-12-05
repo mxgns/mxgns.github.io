@@ -1,4 +1,9 @@
 {
+  "160": {
+    "title": "Japan, day 7 & 8: red leaves and viewing platforms",
+    "category": "travel",
+    "date": "2026-12-04"
+  },
   "159": {
     "title": "Japan, day 6: Inokashira Park and Ghibli Museum",
     "category": "travel",
@@ -926,6 +931,11 @@
   },
   "gallery-3": {
     "title": "Photo archive (page 3)",
+    "category": null,
+    "date": null
+  },
+  "gallery-4": {
+    "title": "Photo archive (page 4)",
     "category": null,
     "date": null
   },
