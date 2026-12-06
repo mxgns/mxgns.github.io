@@ -4,8 +4,15 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-04T00:02:40Z</updated>
+  <updated>2026-12-06T00:02:41Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>And I’m back home again</title>
+    <link href="https://mxgns.uk/161.html" />
+    <id>https://mxgns.uk/161.html</id>
+    <updated>2026-12-06T00:02:41Z</updated>
+    <content type="html"><![CDATA[<p>🛬 And I&rsquo;m back home again</p>]]></content>
+  </entry>
   <entry>
     <title>Japan, day 7 &amp; 8: Red leaves and viewing platforms</title>
     <link href="https://mxgns.uk/160.html" />
@@ -271,14 +278,5 @@
     <updated>2026-10-25T00:02:11Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/131-image-01-resized.jpeg" alt="POV of JNCO Convicts and silver puffer"></figure><p>I wore my JNCO Convicts today and found they are not the best choice in windy weather, as the legs kept getting tangled up with each other! 🙈</p>
 <p>On another note, I have created a page for <a href="my-jnco-collection.html">my JNCO collection</a>, since it has turned into something of a little project.</p>]]></content>
-  </entry>
-  <entry>
-    <title>iPhone Duo-n’t</title>
-    <link href="https://mxgns.uk/130.html" />
-    <id>https://mxgns.uk/130.html</id>
-    <updated>2026-10-24T00:02:10Z</updated>
-    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/130-image-01-resized.jpeg" alt="iPhone Duo (closed)"></figure><figure><img src="https://mxgns.uk/130-image-02-resized.jpeg" alt="iPhone Duo (open)"></figure><p>I went to see the new iPhone Duo today. I have been rather sceptical about the whole thing, but I assumed that once I held it in my hand, it would create the same kind of craving every other iPhone has.</p>
-<p>When I first picked it up, it felt as if it might. I really liked the screen’s dimensions when closed. It felt new and fresh, different from the form factor Apple have played on repeat for so long. However, when trying to use it, I realised it’s way too wide to use comfortably with one hand while standing on the tube. And then, for the main trick, when opening the phone up to reveal the folded screen, the whole thing just felt like a slightly awkward iPad mini.</p>
-<p>So no, iPhone Duo is not for me. I don’t get what it’s for. And at that price?</p>]]></content>
   </entry>
 </feed>
