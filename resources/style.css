@@ -1483,6 +1483,7 @@ section.related h2 {
 }
 
 section.related ul {
+    font-size: 1.07rem; /* same as .post-body */
     list-style: disc;
     padding-left: 40px;
     margin: 0;
@@ -1491,6 +1492,16 @@ section.related ul {
 section.related li {
     display: list-item;
     line-height: 1.65;
+}
+
+/* Links and the unlinked current page share the list's size
+   (`main section a` would otherwise shrink links to 1rem). */
+section.related a {
+    font-size: inherit;
+}
+
+section.related li[aria-current="page"] {
+    font-weight: 600;
 }
 
 .comment {
