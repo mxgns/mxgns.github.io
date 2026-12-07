@@ -4,8 +4,15 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-07T00:02:42Z</updated>
+  <updated>2026-12-07T00:02:43Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>There’s definitely been some progress…</title>
+    <link href="https://mxgns.uk/163.html" />
+    <id>https://mxgns.uk/163.html</id>
+    <updated>2026-12-07T00:02:43Z</updated>
+    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/163-image-01-resized.jpeg" alt="Kitchen in progress"></figure><p>There&rsquo;s definitely been some progress in the kitchen since we <a href="147.html">last checked on the flat</a>, but there’s still some way to go 👷🏻‍♂️</p>]]></content>
+  </entry>
   <entry>
     <title>What I bought in Tokyo</title>
     <link href="https://mxgns.uk/162.html" />
@@ -286,13 +293,5 @@
     <updated>2026-10-27T00:02:13Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/133-image-01-resized.jpeg" alt="Evening view from the balcony"></figure><p>We picked up the keys to our new flat last night, and we’re both super excited!</p>
 <p>It will need a bit of touch-up before we can move in, so we’re meeting with the renovation company tomorrow to scope things out. Best case, we’ll be in by Christmas, but more likely in January.</p>]]></content>
-  </entry>
-  <entry>
-    <title>Just completed on the new flat! We’re…</title>
-    <link href="https://mxgns.uk/132.html" />
-    <id>https://mxgns.uk/132.html</id>
-    <updated>2026-10-26T00:02:12Z</updated>
-    <content type="html"><![CDATA[<p>Just completed on the new flat! We’re picking up the keys tonight. </p>
-<p>So excited! 🥳🥳🥳</p>]]></content>
   </entry>
 </feed>
