@@ -4,8 +4,15 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-07T00:02:43Z</updated>
+  <updated>2026-12-07T00:02:44Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>The jetlag is definitely kicking in now</title>
+    <link href="https://mxgns.uk/164.html" />
+    <id>https://mxgns.uk/164.html</id>
+    <updated>2026-12-07T00:02:44Z</updated>
+    <content type="html"><![CDATA[<p>The jetlag is definitely kicking in now 😴</p>]]></content>
+  </entry>
   <entry>
     <title>There’s definitely been some progress…</title>
     <link href="https://mxgns.uk/163.html" />
@@ -285,13 +292,5 @@
     <updated>2026-10-29T00:02:14Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/134-image-01-resized.jpeg" alt="Sunny view from the new flat"></figure><p>I love how bright the new flat is! 🤩</p>
 <p>We met the builder yesterday to discuss the work needed (mainly a new kitchen, new flooring and a lick of paint). The good news is they’re confident we can move in by Christmas!</p>]]></content>
-  </entry>
-  <entry>
-    <title>We picked up the keys to our new flat…</title>
-    <link href="https://mxgns.uk/133.html" />
-    <id>https://mxgns.uk/133.html</id>
-    <updated>2026-10-27T00:02:13Z</updated>
-    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/133-image-01-resized.jpeg" alt="Evening view from the balcony"></figure><p>We picked up the keys to our new flat last night, and we’re both super excited!</p>
-<p>It will need a bit of touch-up before we can move in, so we’re meeting with the renovation company tomorrow to scope things out. Best case, we’ll be in by Christmas, but more likely in January.</p>]]></content>
   </entry>
 </feed>
