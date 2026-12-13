@@ -4,8 +4,18 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-12T00:02:45Z</updated>
+  <updated>2026-12-13T00:02:46Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>There’s been further progress in the…</title>
+    <link href="https://mxgns.uk/166.html" />
+    <id>https://mxgns.uk/166.html</id>
+    <updated>2026-12-13T00:02:46Z</updated>
+    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/166-image-01-resized.jpeg" alt="Kitchen in progress"></figure><figure><img src="https://mxgns.uk/166-image-02-resized.jpeg" alt="Kitchen in progress"></figure><div class="image-row"><figure style="flex-grow:0.7500"><img src="166-image-02-resized.jpeg" alt="Kitchen in progress"></figure><figure style="flex-grow:0.7500"><img src="166-image-01-resized.jpeg" alt="Kitchen in progress"></figure></div>
+
+<p>There&rsquo;s been further progress in the kitchen 🤩</p>
+<p>We&rsquo;re moving in in just one week, and it seems the kitchen is on track. The floor, however, won&rsquo;t be done in time, and the whole place will also need a lick of paint, so it will be a bit messy for a while.</p>]]></content>
+  </entry>
   <entry>
     <title>For this year’s office Christmas party,…</title>
     <link href="https://mxgns.uk/165.html" />
@@ -285,12 +295,5 @@
     <id>https://mxgns.uk/136.html</id>
     <updated>2026-10-31T00:02:16Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/136-image-01-resized.jpeg" alt="Me inside the window and a beautiful day outside"></figure><p>Today was a day of measuring and figuring out what furniture we need for the new place. And the weather was very nice, too! ☀️</p>]]></content>
-  </entry>
-  <entry>
-    <title>Now that I’ve bought the new flat, I…</title>
-    <link href="https://mxgns.uk/135.html" />
-    <id>https://mxgns.uk/135.html</id>
-    <updated>2026-10-30T00:02:15Z</updated>
-    <content type="html"><![CDATA[<p>Now that I’ve bought the new flat, I feel like I’m entering a new era, so it felt like a good time to update my <a href="now.html">now page</a>.</p>]]></content>
   </entry>
 </feed>
