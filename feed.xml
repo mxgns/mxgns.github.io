@@ -4,8 +4,16 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-14T00:02:48Z</updated>
+  <updated>2026-12-15T00:02:49Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>My favourite Christmas song is Little…</title>
+    <link href="https://mxgns.uk/169.html" />
+    <id>https://mxgns.uk/169.html</id>
+    <updated>2026-12-15T00:02:49Z</updated>
+    <content type="html"><![CDATA[<p>My favourite Christmas song is Little Drummer Boy with David Bowie and Bing Crosby 🥁🎄🎶</p>
+<p>Anyone else performing the same song, and it’s just a very annoying song 😬</p>]]></content>
+  </entry>
   <entry>
     <title>I’ve realised I made a mistake when…</title>
     <link href="https://mxgns.uk/168.html" />
@@ -285,14 +293,5 @@
 <p>So, after some intense vibe coding, I’ve now finally launched one.</p>
 <p>My stats show my traffic is rather limited, so I’m not expecting the guestbook to fill up super quickly. I haven’t even added pagination yet! </p>
 <p>Nevertheless, my <a href="guestbook.html">guestbook</a> is there now, and you’re more than welcome to drop a note if you’re reading this!</p>]]></content>
-  </entry>
-  <entry>
-    <title>Three ways the standard iPad is over-engineered</title>
-    <link href="https://mxgns.uk/138.html" />
-    <id>https://mxgns.uk/138.html</id>
-    <updated>2026-11-03T00:02:18Z</updated>
-    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/138-image-01-resized.jpeg" alt="Annotated photo of my iPad"></figure><p>I recently bought an iPad as a “reading on the sofa” kind of device. Because of my limited use, I went for the low-end, standard iPad, the one Apple awkwardly refers to as the iPad A16.</p>
-<p>It’s a perfect device in so many ways, and I’m super happy with it. A more advanced model would be a waste of money for me.</p>
-<p>However, there are three design choices Apple have made that I feel are completely missing how this low-end iPad is actually being used.</p><p><a href="https://mxgns.uk/138.html" class="read-more">Read more</a></p>]]></content>
   </entry>
 </feed>
