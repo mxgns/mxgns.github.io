@@ -4,8 +4,17 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-15T00:02:49Z</updated>
+  <updated>2026-12-16T00:02:50Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>I threw away our old Roomba yesterday.</title>
+    <link href="https://mxgns.uk/170.html" />
+    <id>https://mxgns.uk/170.html</id>
+    <updated>2026-12-16T00:02:50Z</updated>
+    <content type="html"><![CDATA[<p>I threw away our old Roomba yesterday. </p>
+<p>Just as I put it in the electrical recycling at the recycling centre, the Roomba woke up. The light turned on, and it said “beep”. I honestly felt awful as I walked away - like abandoning a pet! 😭😭😭</p>
+<p>I should just have set it free in the street instead.</p>]]></content>
+  </entry>
   <entry>
     <title>Little Drummer Boy with David Bowie and…</title>
     <link href="https://mxgns.uk/169.html" />
@@ -283,15 +292,5 @@
     <updated>2026-11-07T00:02:20Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/140-image-01-resized.jpeg" alt="Autumnal estate"></figure><p>Needed to go to the new flat for some measurements today.</p>
 <p>Love-love-love my new hood 🍂🥰</p>]]></content>
-  </entry>
-  <entry>
-    <title>New: Sign my guestbook!</title>
-    <link href="https://mxgns.uk/139.html" />
-    <id>https://mxgns.uk/139.html</id>
-    <updated>2026-11-07T00:02:19Z</updated>
-    <content type="html"><![CDATA[<p>I’ve always wanted this blog to feel like blogs did back in the day. In that context, a guestbook has definitely been a missing feature.</p>
-<p>So, after some intense vibe coding, I’ve now finally launched one.</p>
-<p>My stats show my traffic is rather limited, so I’m not expecting the guestbook to fill up super quickly. I haven’t even added pagination yet! </p>
-<p>Nevertheless, my <a href="guestbook.html">guestbook</a> is there now, and you’re more than welcome to drop a note if you’re reading this!</p>]]></content>
   </entry>
 </feed>
