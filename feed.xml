@@ -4,8 +4,16 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-16T00:02:50Z</updated>
+  <updated>2026-12-18T00:02:51Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>I completed my Overground + DLR commute…</title>
+    <link href="https://mxgns.uk/171.html" />
+    <id>https://mxgns.uk/171.html</id>
+    <updated>2026-12-18T00:02:51Z</updated>
+    <content type="html"><![CDATA[<p>I completed my Overground + DLR commute for the last time today.</p>
+<p>Next year: walking to the office 😊</p>]]></content>
+  </entry>
   <entry>
     <title>I threw away our old Roomba yesterday.</title>
     <link href="https://mxgns.uk/170.html" />
@@ -284,13 +292,5 @@
 <li>Walking to the conference</li>
 <li>Nice weather when it was time to head to the airport</li>
 </ol>]]></content>
-  </entry>
-  <entry>
-    <title>Needed to go to the new flat for some…</title>
-    <link href="https://mxgns.uk/140.html" />
-    <id>https://mxgns.uk/140.html</id>
-    <updated>2026-11-07T00:02:20Z</updated>
-    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/140-image-01-resized.jpeg" alt="Autumnal estate"></figure><p>Needed to go to the new flat for some measurements today.</p>
-<p>Love-love-love my new hood 🍂🥰</p>]]></content>
   </entry>
 </feed>
