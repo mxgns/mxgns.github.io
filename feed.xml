@@ -4,8 +4,15 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-27T00:02:55Z</updated>
+  <updated>2026-12-27T00:02:56Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>Greetings from flight BA31 above…</title>
+    <link href="https://mxgns.uk/176.html" />
+    <id>https://mxgns.uk/176.html</id>
+    <updated>2026-12-27T00:02:56Z</updated>
+    <content type="html"><![CDATA[<p>Greetings from flight BA31 above Bucharest ✈️</p>]]></content>
+  </entry>
   <entry>
     <title>We had a nice and relaxing xmas in…</title>
     <link href="https://mxgns.uk/175.html" />
@@ -265,13 +272,5 @@
     <id>https://mxgns.uk/146.html</id>
     <updated>2026-11-21T00:02:26Z</updated>
     <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/146-image-01-resized.jpeg" alt="Oxford Street christmas lights"></figure><p>I actually quite like the Christmas Lights in Oxford Street this year 🤩</p>]]></content>
-  </entry>
-  <entry>
-    <title>I just made another Black Friday…</title>
-    <link href="https://mxgns.uk/145.html" />
-    <id>https://mxgns.uk/145.html</id>
-    <updated>2026-11-20T00:02:25Z</updated>
-    <content type="html"><![CDATA[<p>I just made another Black Friday purchase: a <strong>G-Shock watch</strong>! 🎉</p>
-<p>With a vibrating alarm, this should hopefully replace <a href="68.html">my Apple Watch, which I’ve never loved</a>.</p>]]></content>
   </entry>
 </feed>
