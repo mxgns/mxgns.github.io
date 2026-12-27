@@ -4,8 +4,17 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2026-12-22T00:02:54Z</updated>
+  <updated>2026-12-27T00:02:55Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>We had a nice and relaxing xmas in…</title>
+    <link href="https://mxgns.uk/175.html" />
+    <id>https://mxgns.uk/175.html</id>
+    <updated>2026-12-27T00:02:55Z</updated>
+    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/175-image-01-resized.jpg" alt="Image 1"></figure><figure><img src="https://mxgns.uk/175-image-02-resized.jpg" alt="Image 2"></figure><p>We had a nice and relaxing xmas in Sweden with family, dog walks, xmas food, gin &amp; tonic and glögg (mulled wine).</p>
+<p>And waaay too much candy! 😅</p>
+<p>Upwards and onwards! 🛫</p>]]></content>
+  </entry>
   <entry>
     <title>Up, up and away!</title>
     <link href="https://mxgns.uk/174.html" />
@@ -264,14 +273,5 @@
     <updated>2026-11-20T00:02:25Z</updated>
     <content type="html"><![CDATA[<p>I just made another Black Friday purchase: a <strong>G-Shock watch</strong>! 🎉</p>
 <p>With a vibrating alarm, this should hopefully replace <a href="68.html">my Apple Watch, which I’ve never loved</a>.</p>]]></content>
-  </entry>
-  <entry>
-    <title>Here’s a proper Throwback Thursday for…</title>
-    <link href="https://mxgns.uk/144.html" />
-    <id>https://mxgns.uk/144.html</id>
-    <updated>2026-11-19T00:02:24Z</updated>
-    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/144-image-01-resized.jpeg" alt="A much younger me, hacking away"></figure><p>Here’s a proper Throwback Thursday for you: me writing one of my first-ever computer programmes on the ZX81 👨🏻‍💻</p>
-<p>Notice the black-and-white telly as the screen, the 16 KB external memory module, and the printer using aluminium-coated paper.</p>
-<p>Too bad my development skills never evolved much from there 😂</p>]]></content>
   </entry>
 </feed>
