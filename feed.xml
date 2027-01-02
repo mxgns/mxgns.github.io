@@ -4,8 +4,17 @@
   <link href="https://mxgns.uk" />
   <link rel="self" href="https://mxgns.uk/feed.xml" />
   <id>https://mxgns.uk/</id>
-  <updated>2027-01-01T00:03:00Z</updated>
+  <updated>2027-01-01T00:03:01Z</updated>
   <author><name>MXGNS</name></author>
+  <entry>
+    <title>Hong Kong, day 4</title>
+    <link href="https://mxgns.uk/181.html" />
+    <id>https://mxgns.uk/181.html</id>
+    <updated>2027-01-01T00:03:01Z</updated>
+    <content type="html"><![CDATA[<figure><img src="https://mxgns.uk/181-image-01-resized.jpg" alt="The view from Haw Par Mansion"></figure><figure><img src="https://mxgns.uk/181-image-02-resized.jpg" alt="Haw Par Mansion"></figure><figure><img src="https://mxgns.uk/181-image-03-resized.jpg" alt="Me at M+"></figure><figure><img src="https://mxgns.uk/181-image-04-resized.jpg" alt="Nakagin Capsule"></figure><p>I already shared how <a href="180.html">we celebrated New Year&rsquo;s Eve</a>, but before then, the day started with a bit of culture.</p>
+<p>We started at Haw Par Mansion, a mansion built by &ldquo;The King of Tiger Balm&rdquo; in the 1930. The building itself was nice, but it was quite sad how the accompaning garden (donated to be preserved) had been replaced by a tall apartment complex, with the mansion surrounded on two sides by huge walls. It made me think of those pictures you see from China, where houses are surounded by motorways or the like.</p>
+<p>After coffee, we continued to the art museum M+. Some things that stood out to me were: the exhibition <em>Design Ah!</em> about the role of design in everyday life, <em>The Forty Part Motet</em> with 40 coirists recorded separately and playing in separate speakers, and the permanent exhibition - particularly a capsule from the Nakagin Capsule Tower in Tokyo.</p>]]></content>
+  </entry>
   <entry>
     <title>Hong Kong, day 3: Lamma Island</title>
     <link href="https://mxgns.uk/180.html" />
@@ -277,13 +286,5 @@
 <li>Culture-wise, there wasn’t a lot happening, but we did go to see <a href="116.html">My Neighbour Totoro, the musical</a>.</li>
 </ol>
 <p>All in all, a pretty quiet autumn. The start of winter is looking to be rather intense, though, with the move and no fewer than three countries to visit 🛫</p>]]></content>
-  </entry>
-  <entry>
-    <title>I was hesitating when buying my iPad,…</title>
-    <link href="https://mxgns.uk/150.html" />
-    <id>https://mxgns.uk/150.html</id>
-    <updated>2026-11-22T00:02:30Z</updated>
-    <content type="html"><![CDATA[<p>I was hesitating when <a href="92.html">buying my iPad</a>, since it’s too weak to run Apple AI, and there will soon be a new iPad that can. However, I now honestly think it’s one of its best features!</p>
-<p>On the phone, whenever I try to crop a photo, the annoying AI Extend Photo feature kicks in, but there’s none of that on the iPad 😊</p>]]></content>
   </entry>
 </feed>
